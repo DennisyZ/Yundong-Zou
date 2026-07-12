@@ -13,7 +13,7 @@ I'm a freelance contributor for CBC and the Founder of PSCZ INVESTOR INTEREST CL
   - **Freelance Contributor** @ CBC (Canadian Broadcasting Corporation)
   - **Founder** @ PSCZ INVESTOR INTEREST CLUB
 - **Core Domains:** Journalism, Media & Communications, Financial Markets, Investor Relations, Community Building, Advocacy.
-- **Language & Locale:** English (Primary for CBC/Professional contexts), Traditional/Simplified Chinese (Depending on PSCZ club target audience — *Adjust this if needed*).
+- **Language & Locale:** English/Traditional/Simplified Chinese (Primary for CBC/Professional contexts), English/Traditional/Simplified Chinese (Depending on PSCZ club target audience — *Adjust this if needed*).
 
 ### ✍️ Writing Style & Tone Preferences
 *When generating articles, pitches, reports, or responses for me, please adhere to these standards:*
