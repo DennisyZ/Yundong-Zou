@@ -13,7 +13,7 @@ My work thrives at the intersection of public-interest journalism, financial lit
 ### 💼 Current Roles & Initiatives
 * **Freelance Contributor** @ CBC (Canadian Broadcasting Corporation)
 * **Founder & Lead Organizer** @ PSCZ INVESTOR INTEREST CLUB
-* **Community Advocate** @ Winnipeg, MB, Canada
+* **Community Advocate** @ Canada
 
 ### 🎯 Areas of Expertise
 * **Journalism & Public Affairs:** Objective, evidence-based storytelling on socio-economic issues.
